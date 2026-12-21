@@ -70,10 +70,10 @@ HOW TO ADD A PROJECT:
       </a>
     </td>
     <td width="50%" valign="top" style="min-width:50%">
-      <h3><a href="https://github.com/amirhosin100/#">Vidora</a></h3>
+      <h3><a href="https://github.com/amirhosin100/vidora/">Vidora</a></h3>
       A platform for video sharing and live streaming
       <br/><br/>
-      <a href="https://github.com/amirhosin100/#">
+      <a href="https://github.com/amirhosin100/vidora/">
         <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View repository"/>
       </a>
     </td>
