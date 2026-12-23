@@ -7,7 +7,7 @@
 I build practical web applications, APIs, and backend systems.
 
 [![Website](https://img.shields.io/badge/Website-mirjamal.ir-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mirjamal.ir)
-[![GitHub](https://img.shields.io/badge/GitHub-@amirhosin100-181717?style=for-the-badge&logo=github)](https://github.com/amirhosin100)
+[![GitHub](https://img.shields.io/badge/GitHub-@amirhosseinlab-181717?style=for-the-badge&logo=github)](https://github.com/amirhosseinlab)
 [![Telegram](https://img.shields.io/badge/Telegram-amirhossein__404-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/amirhossein_404)
 
 </div>
@@ -62,18 +62,18 @@ HOW TO ADD A PROJECT:
 <table>
   <tr width="100%">
     <td width="50%" valign="top" style="min-width:50%">
-      <h3><a href="https://github.com/amirhosin100/Telegram-bot">TelegramBot</a></h3>
+      <h3><a href="https://github.com/amirhosseinlab/Telegram-bot">TelegramBot</a></h3>
        A telegram bot made with python and postgresql
       <br/><br/>
-      <a href="https://github.com/amirhosin100/Telegram-bot">
+      <a href="https://github.com/amirhosseinlab/Telegram-bot">
         <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View repository"/>
       </a>
     </td>
     <td width="50%" valign="top" style="min-width:50%">
-      <h3><a href="https://github.com/amirhosin100/vidora/">Vidora</a></h3>
+      <h3><a href="https://github.com/amirhosseinlab/vidora/">Vidora</a></h3>
       A platform for video sharing and live streaming
       <br/><br/>
-      <a href="https://github.com/amirhosin100/vidora/">
+      <a href="https://github.com/amirhosseinlab/vidora/">
         <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View repository"/>
       </a>
     </td>
@@ -86,8 +86,8 @@ HOW TO ADD A PROJECT:
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=amirhosin100&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirhosin100&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=amirhosseinlab&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirhosseinlab&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages"/>
 
 </div>
 
@@ -95,7 +95,7 @@ HOW TO ADD A PROJECT:
 
 ## 📫 Contact
 
-- **GitHub:** [@amirhosin100](https://github.com/amirhosin100)
+- **GitHub:** [@amirhosseinlab](https://github.com/amirhosseinlab)
 - **Website:** [mirjamal.ir](https://mirjamal.ir)
 - **Telegram:** [@amirhossein_404](https://t.me/amirhossein_404)
 
