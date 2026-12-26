@@ -96,7 +96,7 @@ HOW TO ADD A PROJECT:
 ## 📫 Contact
 
 - **GitHub:** [@amirhosseinlab](https://github.com/amirhosseinlab)
-- **Website:** [mirjamal.ir](https://mirjamal.ir)
+- **Website:** [amirverse.ir](https://www.amirverse.ir)
 - **Telegram:** [@amirhossein_404](https://t.me/amirhossein_404)
 
 <div align="center">
